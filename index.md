@@ -21,27 +21,19 @@ The quantitative-qualitative divide in social research reflects a deeper philoso
 - **[[chapters/chapter-02|From Ontology to Method: An Ontologically Situated Critical Realist Approach to Research Methodology]]**
 - [[glossary|Glossary]]
 
-## Concept index
-
-Short, standalone pages for the ideas the chapters build on. They are linked from
-wherever they appear in the text.
-
-- [[Example concept]] — one line on what it means.
-
 ## How to read this book
 
-**Comment in the margin.** Select any passage and the discussion sidebar opens.
-[[how-to-comment|How to comment in the margins]] is a five-minute walkthrough.
-
 **Cite a paragraph.** Paragraphs are numbered in the margin. Click a number to
-copy a link to that paragraph; the **¶ Numbers** button under each page's title
-hides or shows them.
+copy a link to that paragraph; the **Aa** menu at the top of each page hides or
+shows the numbers.
 
-**Suggest an edit.** Found a typo, a broken reference, or a paragraph that does
-not explain what it should? Every page carries a **Suggest an edit** button; no
-account is needed. Every page also has an **Edit on GitHub** link that opens the
-page's source, where anyone with a free GitHub account can propose a change. A
-maintainer reviews everything before it reaches the book.
+**Suggest a change.** Found a typo, a broken reference, or a paragraph that does
+not explain what it should? Open **Contribute** at the top of any page: **Edit
+this page** proposes a change to the text itself, and **Note to the authors**
+sends the authors a note, with no account needed. The authors review everything
+before it reaches the book.
+
+**Margin comments** are coming soon for classes.
 
 ---
 
